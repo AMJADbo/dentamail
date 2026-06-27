@@ -1,0 +1,55 @@
+.page { max-width: 800px; }
+.pageHeader { margin-bottom: 28px; }
+.pageTitle { font-size: 1.6rem; font-weight: 800; color: var(--text); }
+.pageDesc { font-size: 0.9rem; color: var(--text-secondary); margin-top: 2px; }
+
+.settingsForm { display: flex; flex-direction: column; gap: 24px; }
+
+.section { padding: 28px; }
+.sectionTitle {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 1.1rem; font-weight: 700; color: var(--text);
+  margin-bottom: 18px;
+}
+.sectionDesc {
+  font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 14px; line-height: 1.5;
+}
+.sectionDesc code {
+  background: var(--bg-alt); padding: 2px 6px; border-radius: 4px; font-size: 0.8rem;
+}
+
+.formGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.signaturePreview {
+  margin-top: 14px; padding: 16px; background: var(--bg-alt);
+  border-radius: var(--radius-md); border: 1px dashed var(--border);
+}
+.previewLabel { font-size: 0.78rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 8px; }
+.previewContent { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
+
+.planInfo { display: flex; flex-direction: column; gap: 16px; }
+.planDetails { display: flex; flex-direction: column; gap: 16px; }
+.planDetail { display: flex; flex-direction: column; gap: 4px; }
+.planDetailLabel { font-size: 0.82rem; color: var(--text-secondary); }
+.planDetailValue { font-size: 0.85rem; font-weight: 600; color: var(--text); }
+
+.progressBar {
+  width: 100%; height: 8px; background: var(--bg-alt);
+  border-radius: var(--radius-full); overflow: hidden;
+}
+.progressFill {
+  height: 100%; background: var(--primary-light);
+  border-radius: var(--radius-full);
+  transition: width var(--transition-slow);
+}
+
+.planBadge { display: flex; }
+
+.saveBar {
+  display: flex; justify-content: flex-end; padding-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .formGrid { grid-template-columns: 1fr; }
+  .section { padding: 20px; }
+}
